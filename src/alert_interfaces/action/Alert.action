@@ -1,0 +1,14 @@
+# Goal
+int32 violation_id
+string severity
+string description
+
+---
+# Result
+bool success
+string message
+
+---
+# Feedback
+string current_status
+int32 progress
